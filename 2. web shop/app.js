@@ -23,7 +23,7 @@ export const db = await mysql.createConnection({
     host: 'localhost',
     user: 'root',
     database: 'webshop',
-    password: 'password',
+    password: 'root',
     multipleStatements: true
 });
 
